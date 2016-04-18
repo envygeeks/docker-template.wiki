@@ -28,7 +28,7 @@ All repos have master (parent metadata) and repo metadata that is merged in as t
 
 ### Repository
 
-`repos/repo/opts.yml`
+`repos/example/opts.yml`
 ```yml
 tags:
   hello: world
@@ -46,7 +46,7 @@ maintainer: "Thug <person@thug.lyfe>"
 push: false
 ```
 
-**Any metadata found in the global `opts.yml` file can be overridden within the repositories `opts.yml`.  So any data can be both local and globally set on a per respository basis... however you see fit.**
+**Any metadata found in the global `opts.yml` file can be overridden within the repositories `opts.yml`.  So any data can be both local and globally set on a per repository basis... however you see fit.**
 
 ## Querying
 
