@@ -1,1 +1,1 @@
-Copyright 2016 Jordon Bedwell - Licence: CC BY-SA 4.0
+Copyright 2016 Jordon Bedwell - License: `CC BY-SA 4.0`
