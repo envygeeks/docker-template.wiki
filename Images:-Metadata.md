@@ -1,4 +1,4 @@
-In Docker Template metadata is nothing more than a bunch of data that is overriden from the bottom to the top.  Pretty much anything can be overriden, including your repository root, base images, types and well.. anything. By default the order of importance is: ***CLI > repo/\<repo>/opts.yml > opts.yml***
+In Docker Template metadata is nothing more than a bunch of data that is overriden from the bottom to the top.  Pretty much anything can be overriden, including your repository root, base images, types and well.. anything. By default the order of importance is: ***CLI > repos/example/opts.yml > opts.yml***
 
 ## Defaults
 
