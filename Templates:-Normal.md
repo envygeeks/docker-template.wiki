@@ -1,5 +1,3 @@
-# Templates: Normal
-
 A normal template is for the most part exactly like any other Docker template except it has queryable data and a context that we create for that data before allowing Docker to create it's own context.
 
 ## Dockerfile
