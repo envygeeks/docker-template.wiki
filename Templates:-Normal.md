@@ -1,7 +1,5 @@
 A normal template is for the most part exactly like any other Docker template except it has queryable data and a context that we create for that data before allowing Docker to create it's own context.
 
-[[_TOC_]]
-
 ## Dockerfile
 
 Just like any Docker image, you have a `Dockerfile`, it can be transformed using variables and other stuff on a per-tag/group basis because we run all your Dockerfile's through ERB before creating your context for Docker.
