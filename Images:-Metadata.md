@@ -64,7 +64,7 @@ pkgs:
 
 ***USAGE NOTE: You do not need to provide all three keys ("tag", "group", and "all".) You can provide one or all of them as the lack of other keys is what decides whether or not an attribute is queryable.  So if you provide "tag" and "other_key" then data will not be queryable at all, however.. if you provide "tag" only, the data will be queryable.***
 
-## Accessing Metadata within the Dockerfile and rootfs.erb
+## Accessing within the `Dockerfile`/`rootfs.erb`
 
 By default (and always) we run all Dockerfiles and `rootfs.erb` through (well you guessed it) ERB.  We will pass the metadata to you as the `@metadata` instance variable.  This is
 a class that has fallback and mergeable methods and indifferent raw access.
