@@ -196,6 +196,12 @@ packages:
       - libssl-dev
 ```
 
+```
+@metadata[:packages][:all] # => [
+#  "ruby2.3"
+# ]
+```
+
 ### `#to_h`, `#to_a`, and `#to_s` raw data.
 
 If you wish to pull out the raw data instead of transforming it, when you run `#to_h`, `#to_a` and `#to_s` you can add the keyword `raw` with a value of true and at that point it will immediately skip all transformation and send you the raw data with those respective methods ran on them.
