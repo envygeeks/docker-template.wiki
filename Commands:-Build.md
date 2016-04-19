@@ -29,3 +29,7 @@ Build all (or some) of your repositories
 ```
 
 ***You can send as many repos/images as you like, or you can send none, the lack of any repos/images will result in all of the possible images being built from your `repos/` folder.  This is good for automated building. NOTE: When building images we sort them, in that scratch images are built first, normal images are built second and aliases are done last, so that if you have dependencies within your dependencies hopefully they will get built first, however this is not always likely if your images rely on another normal image.  In that case you might want to send a manual list.***
+
+## By Diff
+
+Sending the `--diff` flag to build will force Docker Template to use Git to pull the last commit and get a diff of the files that have changed, so that it will filter the repos you send (or if you send none -- all of the repos) and build only what has changed.
