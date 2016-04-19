@@ -14,6 +14,7 @@ Usage:
   docker-template build [REPOS [OPTS]]
 
 Options:
+  [--diff], [--no-diff]              # Build only modified repositories.
   [--cache-only], [--no-cache-only]  # Only cache your repositories, don't build.
   [--clean-only], [--no-clean-only]  # Only clean your repositories, don't build.
   [--push-only], [--no-push-only]    # Only push  your repositories, don't build.
