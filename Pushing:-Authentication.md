@@ -5,4 +5,4 @@ Docker Template can attempt to push your image (after authenticating.) It will d
 * `$DOCKER_PASSWORD`
 * `$DOCKER_EMAIL`
 
-***PROTIP: If you are on Travis-CI or another public CI, make sure to encrypt those variables so that nobody gets your authentication information.***
+***PROTIP: If you are on Travis-CI or another public CI, make sure to encrypt those variables so that nobody gets your authentication information. On Travis you can do this with `bundle exec travis encrypt data`***
