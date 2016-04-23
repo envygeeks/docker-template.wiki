@@ -29,5 +29,8 @@ Docker Template can output a list of images via `docker-template list`. This lis
 Usage:
   docker-template list [OPTS]
 
+Options:
+  [--help], [--no-help]  # Output this.
+
 List all possible builds.
 ```
