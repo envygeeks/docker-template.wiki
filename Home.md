@@ -30,10 +30,10 @@ gem "docker-template", {
 
 ```
 Commands:
-  docker-template build [REPOS [OPTS]]  # Build all (or some) of your repositories.
-  docker-template cache [REPOS [OPTS]]  # Cache all (or some) of your repositories.
-  docker-template clean [REPOS [OPTS]]  # Clean all (or some) of your repositories caches.
-  docker-template help [COMMAND]        # Describe available commands or one specific command
-  docker-template list [OPTS]           # List all possible builds.
-  docker-template push [REPOS [OPTS]]   # Push all (or some) of your repositories.
+  docker-template build
+  docker-template cache
+  docker-template clean
+  docker-template help
+  docker-template list
+  docker-template push
 ```
