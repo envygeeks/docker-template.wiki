@@ -130,7 +130,7 @@ VOLUME <%= @metadata.volumes %>
 EXPOSE 3000
 ```
 
-### `/docker/copy/copy/all/etc/startup3.d/discourse/run`
+### `/docker/copy/all/etc/startup3.d/discourse/run`
 
 ```bash
 #!/bin/sh
@@ -163,7 +163,7 @@ else
 fi
 ```
 
-### `/docker/copy/copy/all/etc/startup3.d/discourse/finish`
+### `/docker/copy/all/etc/startup3.d/discourse/finish`
 
 ```bash
 #!/bin/sh
