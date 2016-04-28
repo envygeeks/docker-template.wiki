@@ -1,4 +1,4 @@
-In Docker Template metadata is nothing more than a bunch of data that is overriden from the bottom to the top.  Pretty much anything can be overriden, including your repository root, base images, types and well.. anything. By default the order of importance is: ***CLI > repos/example/opts.yml > opts.yml***
+In Docker Template metadata is nothing more than a bunch of data that is overriden from the bottom to the top.  Pretty much anything can be overriden, including your repository root, base images, types and well.. anything. By default the order of importance is: ***CLI > repos/example/opts.yml > opts.yml*** or in the case of a project: ***CLI > docker/template.yml***
 
 ## Defaults
 
@@ -24,7 +24,7 @@ tags: {}
 
 ## Master/Repository
 
-All repos have master (parent metadata) and repo metadata that is merged in as the most important metadata.  Anything set globally can be overridden locally because at the end of the day, it all sits in the same spot and is merged in on an importance basis.
+All repos have master (parent metadata) and repo metadata that is merged in as the most important metadata.  That is, unless you are doing a project build, in which case there is only the repo metadata.  Anything set globally can be overridden locally because at the end of the day, it all sits in the same spot and is merged in on an importance basis.
 
 ### Repository
 
@@ -64,9 +64,9 @@ pkgs:
 
 ***USAGE NOTE: You do not need to provide all three keys ("tag", "group", and "all".) You can provide one or all of them as the lack of other keys is what decides whether or not an attribute is queryable.  So if you provide "tag" and "other_key" then data will not be queryable at all, however.. if you provide "tag" only, the data will be queryable.***
 
-## Accessing within the `Dockerfile`/`rootfs.erb`
+## Accessing within the `Dockerfile`/`Rootfs`
 
-By default (and always) we run all Dockerfiles and `rootfs.erb` through (well you guessed it) ERB.  We will pass the metadata to you as the `@metadata` instance variable.  This is
+By default (and always) we run all Dockerfiles and `Rootfs` through (well you guessed it) ERB.  We will pass the metadata to you as the `@metadata` instance variable.  This is
 a class that has fallback and mergeable methods and indifferent raw access.
 
 ### Indifferent access
